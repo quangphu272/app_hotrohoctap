@@ -1,0 +1,9 @@
+# Backend
+node_modules/
+.env
+
+# Frontend
+app/node_modules/
+app/.expo/
+app/android/
+app/ios/
